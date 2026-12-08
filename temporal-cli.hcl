@@ -4,7 +4,7 @@ description = "temporal cli"
 
 version "0.10.2" "0.7.0" "0.10.7" "0.11.0" "0.12.0" "0.13.0" "0.13.1" "0.13.2" "1.0.0"
         "1.1.0" "1.1.1" "1.3.0" "1.5.1" "1.6.0" "1.6.1" "1.6.2" "1.7.0" "1.7.1" "1.7.2" "1.7.3"
-        "1.8.0" "1.8.1" "1.8.2" "1.8.3" "1.9.1" "1.10.0" "1.10.1" {
+        "1.8.0" "1.8.1" "1.8.2" "1.8.3" "1.9.1" "1.10.0" "1.10.1" "1.10.2" {
   auto-version {
     github-release = "temporalio/cli"
   }
@@ -104,4 +104,7 @@ sha256sums = {
   "https://github.com/temporalio/cli/releases/download/v1.10.1/temporal_cli_1.10.1_darwin_amd64.tar.gz": "8ec6c513ad2177de4eb15d2cb17a4fe5070e6078afd7f80bdfcc37fae459d3c4",
   "https://github.com/temporalio/cli/releases/download/v1.10.1/temporal_cli_1.10.1_linux_amd64.tar.gz": "4c1500e2ce2d4de136e5fe8852d9b7f82eb62f19b6b383b3e0c040519a9d20b1",
   "https://github.com/temporalio/cli/releases/download/v1.10.1/temporal_cli_1.10.1_darwin_arm64.tar.gz": "94f7f982b26438e8abbde6000ba471b694be6a2413b31f6162f87a9f9c48c738",
+  "https://github.com/temporalio/cli/releases/download/v1.10.2/temporal_cli_1.10.2_linux_amd64.tar.gz": "83393382bc386e64e6b18fd62e2f145662e38a130b075c9c71c4ff65eacf7894",
+  "https://github.com/temporalio/cli/releases/download/v1.10.2/temporal_cli_1.10.2_darwin_amd64.tar.gz": "84bf3eadb793f8c20ec1703b26eca2233480257ea920ff5e48de1c5084328ee4",
+  "https://github.com/temporalio/cli/releases/download/v1.10.2/temporal_cli_1.10.2_darwin_arm64.tar.gz": "517b60d811253a8e2b109896ae6fbbd2f261d67bd07f8da85ba78e331f2bc0dc",
 }
