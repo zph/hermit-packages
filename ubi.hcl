@@ -31,7 +31,7 @@ platform "linux" "arm64" {
 // # }
 // Earlier versions use a different release download scheme and are not supported.
 version "0.5.2" "0.6.0" "0.6.1" "0.7.0" "0.7.1" "0.8.4" "0.9.0" "0.10.0" "0.12.0"
-        "0.13.0" {
+        "0.13.0" "0.14.0" {
   auto-version {
     github-release = "houseabsolute/ubi"
   }
@@ -90,4 +90,8 @@ sha256sums = {
   "https://github.com/houseabsolute/ubi/releases/download/v0.13.0/ubi-Linux-musl-x86_64.tar.gz": "fa5ce75307cd691c8260d7e83f1b71d66c54aa1ffc7aedb646adc447815098aa",
   "https://github.com/houseabsolute/ubi/releases/download/v0.13.0/ubi-macOS-arm64.tar.gz": "c43b0e9ea7691c92dbcf8d6c00e3ca97036ee6c14b1d354357d49aeec598ac82",
   "https://github.com/houseabsolute/ubi/releases/download/v0.13.0/ubi-macOS-x86_64.tar.gz": "23a427232585d4135644f8a8bcc32aaed4b0eeca6e3f414ace42b7e06432ca56",
+  "https://github.com/houseabsolute/ubi/releases/download/v0.14.0/ubi-Linux-musl-x86_64.tar.gz": "f64ed7631b97324e7d415e71383bb8f14d09a6dd0ab7c0c54c7324423e735572",
+  "https://github.com/houseabsolute/ubi/releases/download/v0.14.0/ubi-Linux-musl-arm64.tar.gz": "39c43195f0ebb63fc72eae2afc61cedd86e865e56bc0904347f5a6af54099989",
+  "https://github.com/houseabsolute/ubi/releases/download/v0.14.0/ubi-macOS-x86_64.tar.gz": "fb5a882136b40522682aabe76231d84133d2c7c4bd69ee4ef5c69e56160ec66f",
+  "https://github.com/houseabsolute/ubi/releases/download/v0.14.0/ubi-macOS-arm64.tar.gz": "199dfce4b1aa273336beb127ff4ed5bf28d3ad25906cd2749c22e323a2c50ed1",
 }
