@@ -169,6 +169,10 @@ sha256sums = {
   "https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_darwin_arm64.tar.gz": "685845cb4018e9c99c6ab3aa8d14bef095f2d3eef74daf18bf88001bd69de013",
   "https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_amd64.tar.gz": "b98d9f3b398399417924a8f999b36a3bad6f970d0758897f7299abf437e18f84",
   "https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_arm64.tar.gz": "e591b245c90a553ca7c5cdf124db4f91fecce93a7e1d8ebdb7bc9cca07143133",
+  "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_arm64.tar.gz": "12364d570ae31725b9591baa7c8381ca099e98c2f40a28d519f394795cd9843a",
+  "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_darwin_amd64.tar.gz": "20a1ae3a11dc49f02c286eec2485fc3ceb0a14811bf1c27ec776dd5477c712fd",
+  "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_darwin_arm64.tar.gz": "11f3ba2fadba9165a75e864e6410d503df5416a1a499fd18223e7c6d19613b0e",
+  "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_amd64.tar.gz": "f7bd1fc238c8d5d21f7f1e9de4b9c81408f45f4b7856e001fa5185b19cf5ef26",
 }
 description = "Manage your dotfiles across multiple diverse machines, securely."
 homepage = "https://chezmoi.io"
@@ -200,7 +204,7 @@ version "2.26.0" "2.44.0" "2.45.0" "2.47.0" "2.47.1" "2.47.2" "2.47.3" "2.47.4"
 }
 
 // Recent releases no longer publish the standalone darwin-amd64 binary.
-version "2.74.0" "2.74.1" "2.74.2" "2.75.0" {
+version "2.74.0" "2.74.1" "2.74.2" "2.75.0" "2.75.1" {
   source = "https://github.com/twpayne/chezmoi/releases/download/v${version}/chezmoi_${version}_${os}_${arch}.tar.gz"
 
   platform "darwin" "amd64" {
